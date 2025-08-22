@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string-array name="options">
+        <item name="1">One time</item>
+        <item name="2">Two times</item>
+        <item name="3">Three times</item>
+        <item name="4">Four times</item>
+     
+    </string-array>
+	<string-array name="optionvalues">
+        <item name="1">1</item>
+        <item name="2">2</item>
+        <item name="3">3</item>
+        <item name="4">4</item>
+    </string-array>
+
+    <string-array name="timeoptions">
+        <item name="1">3 Seconds</item>
+        <item name="2">5 Seconds</item>
+        <item name="3">8 Seconds</item>
+        <item name="4">10 Seconds</item>
+        <item name="5">15 Seconds</item>
+
+    </string-array>
+    <string-array name="timeoptionvalues">
+        <item name="1">3000</item>
+        <item name="2">5000</item>
+        <item name="3">8000</item>
+        <item name="4">10000</item>
+        <item name="5">15000</item>
+    </string-array>
+	
+    
+    
+     <string-array name="time_options">
+    
+    <item>200 milliseconds</item>
+    <item>300 milliseconds</item>
+    <item>400 milliseconds</item>
+    <item>500 milliseconds</item>
+     </string-array>
+
+  <string-array name="time_values">
+    
+    <item>200</item>
+    <item>300</item>
+    <item>400</item>
+    <item>500</item>
+    </string-array>
+
+  <string-array name="blink_options">
+    <item>3</item>
+    <item>4</item>
+    <item>5</item>
+    <item>6</item>
+    <item>7</item>
+    </string-array>
+
+  <string-array name="blink_values">
+    <item>3</item>
+    <item>4</item>
+    <item>5</item>
+    <item>6</item>
+    <item>7</item>
+  </string-array>
+  
+  
+  <string-array name="flash_options">
+    <item>Type 1</item>
+    <item>Type 2</item>
+    <item>Type 3</item>
+    
+    </string-array>
+
+  <string-array name="flash_values">
+    <item>1</item>
+    <item>2</item>
+    <item>3</item>
+     </string-array>
+  
+</resources>
